@@ -254,6 +254,4 @@ After the cleanup, `show security nat source rule all` lists only `internal-pat`
 
 ## Topology
 
-Upload the topology image to [`docs/images/`](docs/images/). Suggested filename: `SRX-Source-NAT-Rule-Ordering-Topology.svg`.
-
-<!-- Add the topology image here after uploading it. -->
+![Source NAT Topology](docs/images/Source%20NAT%20Topology.svg)
