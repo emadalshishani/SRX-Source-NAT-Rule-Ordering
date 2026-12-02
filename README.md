@@ -2,6 +2,10 @@
 
 A hands-on Juniper SRX lab showing that source NAT rules are evaluated in order: a specific rule placed after a general rule is shadowed and never used until its position is changed. It also shows what happens to return traffic when a network is excluded from NAT.
 
+## Topology
+
+![Source NAT Topology](docs/images/Source%20NAT%20Topology.svg)
+
 ## SRX Advanced NAT series
 
 | # | Lab | Focus |
@@ -251,7 +255,3 @@ After the cleanup, `show security nat source rule all` lists only `internal-pat`
 - [SRX-Destination-NAT-Processing-Order](https://github.com/emadalshishani/SRX-Destination-NAT-Processing-Order) - previous lab in this series: destination NAT is applied before policy lookup.
 - [SRX-Address-Books-and-Policy-Ordering](https://github.com/emadalshishani/SRX-Address-Books-and-Policy-Ordering) - the same ordering principle applied to security policies.
 - [SRX-Advanced-Security-Policies](https://github.com/emadalshishani/SRX-Advanced-Security-Policies) - application-based policy matching and deny logging.
-
-## Topology
-
-![Source NAT Topology](docs/images/Source%20NAT%20Topology.svg)
